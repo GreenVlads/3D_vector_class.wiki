@@ -1,5 +1,5 @@
 ## Elements diagram ##
-![alt](https://drive.google.com/open?id=1AVIC-E8PUuoOKZSbpHSxUDn0559-ZxBU)
+![](https://vk.com/albums131546579?z=photo131546579_457241759%2Fphotos131546579)
 ## Elements description ##
 - ***Node.js server***: tracking changes on the data page
 - ***C++ processor***: computing math predictions
